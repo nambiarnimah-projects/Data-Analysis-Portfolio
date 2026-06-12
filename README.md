@@ -42,12 +42,15 @@ Table of Contents
 Projects
 
 1.E-Commerce Sales Analysis:
-SQL Power BI
+
+SQL Power BI  
+
 An e-commerce store had years of order data but no clear view of where revenue actually came from. I wrote SQL queries to break down sales by category, region, and time period, then built a Power BI dashboard to present the findings.
 Furniture generated the highest revenue (~10% of total) despite having fewer orders than other categories. Office Supplies had the highest order volume but lower per-transaction value. Technology sales fluctuated year-on-year, pointing to seasonal demand patterns. The core finding — that order volume and revenue are not the same thing — is the kind of insight that changes how a business prioritizes inventory and pricing.
 View Project →(
 
 Customer Segmentation using RFM Analysis
+
 SQL Power BI
 
 The problem with treating all customers the same is that your best buyers and your churned users get identical messaging. This project segments an e-commerce customer base using RFM analysis — Recency, Frequency, and Monetary value — calculated entirely in SQL using window functions and aggregations.
@@ -55,6 +58,7 @@ Customers were grouped into six segments: Best Customers, Loyal Customers, Big S
 View Project →
 
 3.AQI Prediction & Air Pollution Risk Analysis
+
 Python Scikit-Learn Streamlit Pandas
 
 Air quality is determined by a combination of pollutants and weather conditions that interact in non-obvious ways. This project analyses 13,979 records across variables including PM2.5, PM10, NO2, SO2, CO, O3, temperature, wind, and precipitation to predict AQI and identify which factors matter most.
@@ -64,6 +68,7 @@ Random Forest was selected and deployed as a live Streamlit app. On test day it 
 View Project →
 
 4.Real-Time System Monitoring & Anomaly Detection Dashboard
+
 Python FastAPI Streamlit MySQL
 
 Fixed thresholds are a poor fit for systems where normal behaviour shifts depending on load. This project builds a full monitoring pipeline — data collector → FastAPI backend → MySQL storage → statistical monitoring layer → live Streamlit dashboard — that tracks CPU, memory, disk, and network usage in real time.
